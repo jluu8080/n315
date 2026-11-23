@@ -1,0 +1,161 @@
+.createRecipePage
+{
+    width: 982px;
+    max-width: 100%;
+    margin: 120px auto;
+
+    // background-color: lightgreen;
+
+    input
+    {
+        width: 100%;
+        height: 30px;
+
+        font-family: inter_regular;
+        font-size: 20px;
+        color: black;
+
+        outline: transparent;
+        background-color: transparent;
+        border-color: transparent;
+        border-bottom: 3px solid black;
+
+        margin-top: 5px; //Just to space out the <p> tag and the input itself.
+    }
+
+    input::placeholder
+    {
+        color: black;
+    }
+
+    p
+    {
+        font-family: inter_regular;
+        font-size: 20px;
+        margin-bottom: 0;
+    }
+
+    .header
+    {
+        font-family: caveat_regular;
+        font-size: 25px;
+        font-weight: bold;
+
+        margin-bottom: 80px;
+    }
+
+    .inputFields
+    {
+        div
+        {
+            margin-bottom: 50px;
+        }
+
+        .recipeImg
+        {
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            // background-color: lightcoral;
+
+            .attachFileBtn
+            {
+                width: 110px;
+                height: 36px;
+                
+                background-color: #EFA7A7;
+                border-color: transparent;
+                border-radius: 24px; //Had to take my best guess
+                box-shadow: 0px 10px 3px 0px #00000029;
+
+                font-family: caveat_regular;
+                font-size: 17px;
+
+
+            }
+        }
+
+        // .recipeNameContainer
+        // {
+
+        // }
+
+        // .recipeDescContainer
+        // {
+
+        // }
+
+        // .recipeTimeContainer
+        // {
+
+        // }
+
+        .recipeServingContainer
+        {
+            #recipeServingInput
+            {
+                margin-bottom: 100px;
+            }
+        }
+
+        .recipeInstructionsContainer,
+        .recipeIngredientsContainer
+        {
+            display:flex;
+            flex-direction: column;
+            margin-bottom: 25px; //Adjusted it from the Original so it's more concise.
+
+            p
+            {
+                margin-bottom: 36px;
+            }
+
+            .ingredientsList
+            {
+                position: relative;
+
+                input
+                {
+                    margin-bottom: 64px;
+                }
+
+                .addInstructionBtn,
+                .addIngredientBtn
+                {
+
+                    width: 38px;
+                    height: 38px;
+
+                    background-color: #EFA7A7;
+                    border-color: transparent;
+                    border-radius: 50%;
+
+
+                    position: absolute;
+                    bottom: 70px;
+                    right: 0px;
+                }
+            }
+        }
+
+        .createRecipeBtn
+        {
+            width: 422px;
+            height: 52px;
+
+            border-color: transparent;
+            background-color: #EFA7A7;
+            border-radius: 28px;
+
+            box-shadow: 0px 10px 3px 0px #00000029;
+
+            font-family: caveat_regular;
+            font-size: 25px;
+
+            display: block;
+            margin: 0 auto;
+
+        }
+    }
+
+}

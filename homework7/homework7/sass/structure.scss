@@ -8,11 +8,6 @@ html, body {
  height: 100%;
 }
 
-html, body
-{
-    height: 100%;
-}
-
 body
 {
     display: flex;
@@ -41,6 +36,26 @@ body.recipes
 
 }
 
+body.yourRecipe
+{
+    background: linear-gradient(rgba(167, 232, 189, 0.8), rgba(167, 232, 189, 0.8)),
+     url("../src/images/browse_backgroundIMG.png");
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+}
+
+body.browse
+{
+    background: linear-gradient(rgba(167, 232, 189, 0.8), rgba(167, 232, 189, 0.8)),
+     url("../src/images/browse_backgroundIMG.png");
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+}
+
 #app {
     flex: 1;              // instead of height: 100%
     display: flex;
@@ -58,6 +73,11 @@ a
 {
     text-decoration: none;
     color: black;
+}
+
+.center
+{
+    margin:0 auto;
 }
 
 @font-face {
@@ -78,4 +98,24 @@ a
 @font-face {
     font-family: inter_regular;
     src: url("/src/fonts/Inter/static/Inter_18pt-Regular.ttf");
+}
+
+.pizza
+{
+    background-image: url("../src/images/pizza.png");
+}
+
+.burger
+{
+    background-image: url("../src/images/burger.png");
+}
+
+.chickenBiryani
+{
+    background-image: url("../src/images/chickenBiryani.png");
+}
+
+.chChowMein
+{
+    background-image: url("../src/images/chowMein.png");
 }
