@@ -1,6 +1,6 @@
 # Final Project – Coffee Maker Shop
 
-**Web 4 link:** ADD WEB 4 URL HERE
+**Web 4 link:** https://in-info-web4.luddy.indianapolis.iu.edu/~jasoluu/n315/finalProject/
 
 ## Overview
 This is my final project for N315. It is a one-page e-commerce site for coffee makers, modeled on Keurig's coffee maker shop page. Users can browse coffee makers, add them to a shopping cart with **Buy Now**, and create an account, log in and log out with Firebase Authentication.
