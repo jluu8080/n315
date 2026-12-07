@@ -1,6 +1,6 @@
 # Homework 8
 
-**Web 4 link:** https://in-info-web4.luddy.indianapolis.iu.edu/~jasoluu/n315/homework8/
+**Web 4 link:** https://in-info-web4.luddy.indianapolis.iu.edu/~jasoluu/n315/homework8/dist/
 
 This should be a Firebase project so make sure you create your project first and then start coding. You will be building out the rest of your Jungle Cook and making it fully functional. I also need you to understand how to read and create data.
 
