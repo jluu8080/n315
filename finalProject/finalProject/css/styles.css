@@ -1,0 +1,236 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin-bottom: 16px;
+}
+
+header {
+  width: 1280px;
+  padding-top: 40px;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+header {
+  max-width: 1280px;
+  padding: 30px 40px;
+}
+header nav {
+  width: 100%;
+  background-color: salmon;
+}
+header nav .navTop {
+  width: 100%;
+}
+header nav .navTop .logo {
+  width: 175px;
+  height: 30px;
+}
+header nav .navTop .logo img {
+  width: 100%;
+  height: 100%;
+}
+header nav .navTop .searchField {
+  width: 600px;
+  height: 40px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-radius: 15px;
+  padding: 10px;
+}
+header nav .navTop .searchField .searchIcon {
+  width: 30px;
+  height: 30px;
+  background-image: url("../src/assets/icons/searchIcon.png");
+  background-position: center;
+  background-size: contain;
+}
+header nav .navTop .searchField #searchInput {
+  width: 543px;
+  height: 100%;
+  border-color: transparent;
+}
+.productsContainer .productCard {
+  position: relative;
+  width: 280px;
+  height: 765px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-bottom: 22px;
+  gap: 15px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+}
+.productsContainer .productCard .trenderTag {
+  max-width: 164px;
+  height: 20px;
+  border-radius: 5px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  padding-left: 8px;
+  padding-right: 8px;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.productsContainer .productCard .trenderTag p {
+  font-size: 10px;
+  text-align: center;
+  margin: 0;
+}
+.productsContainer .productCard .productImage {
+  margin-top: 94px;
+  width: 256px;
+  height: 207px;
+  position: relative;
+}
+.productsContainer .productCard .productImage img {
+  width: 100%;
+  height: 100%;
+}
+.productsContainer .productCard .productColors {
+  width: 250px;
+  height: 30px;
+  background-color: lightgray;
+}
+.productsContainer .productCard .productName {
+  width: 256px;
+  height: 40px;
+  color: #393939;
+}
+.productsContainer .productCard .productPricing {
+  width: 256px;
+  min-height: 87px;
+  display: flex;
+  flex-direction: column;
+}
+.productsContainer .productCard .productPricing .price_withStarterKit,
+.productsContainer .productCard .productPricing .price_siteDeal {
+  width: 100%;
+  height: 40px;
+  background-color: lightgreen;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.productsContainer .productCard .productPricing .price_withStarterKit .pricing .discPrice,
+.productsContainer .productCard .productPricing .price_siteDeal .pricing .discPrice {
+  color: red;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+}
+.productsContainer .productCard .productPricing .price_withStarterKit .pricing .basePrice,
+.productsContainer .productCard .productPricing .price_siteDeal .pricing .basePrice {
+  color: #6c6c6e;
+  font-size: 14px;
+  text-decoration: line-through;
+  margin: 0;
+}
+.productsContainer .productCard .productPricing .price_withStarterKit .pricingDesc,
+.productsContainer .productCard .productPricing .price_siteDeal .pricingDesc {
+  color: #474646;
+  font-weight: 600;
+  margin: 0;
+}
+.productsContainer .productCard .productPricing .dividerLine {
+  background-color: #6c6c6e;
+  width: 100%;
+  height: 1px;
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+.productsContainer .productCard .couponTag {
+  width: 256px;
+  background-color: lightpink;
+}
+.productsContainer .productCard .couponTag .couponBanner {
+  width: 55px;
+  height: 20px;
+  background-color: #540101;
+}
+.productsContainer .productCard .couponTag .couponBanner p {
+  color: white;
+  font-size: 14px;
+  text-align: center;
+  margin: 0;
+}
+.productsContainer .productCard .couponTag .couponTXT {
+  color: #540101;
+}
+.productsContainer .productCard .couponTag .couponTXT .couponDisclaimer {
+  font-size: 12px;
+}
+.productsContainer .productCard .productRatingContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+  color: #393939;
+  font-size: 18px;
+  background-color: lightblue;
+}
+.productsContainer .productCard .productRatingContainer p {
+  margin: 0;
+}
+.productsContainer .productCard .productRatingContainer .stars {
+  --percent: calc(var(--rating) / 5 * 100%);
+  background: linear-gradient(90deg, #f5a623 var(--percent), #ccc var(--percent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.productsContainer .productCard .freeShippingIcon {
+  margin-right: auto;
+  margin-left: 10px;
+}
+.productsContainer .productCard .compareCheckBoxContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.productsContainer .productCard .compareCheckBoxContainer .compareCheckBox {
+  width: 20px;
+  height: 20px;
+  margin-right: 5px;
+}
+.productsContainer .productCard .compareCheckBoxContainer .compareTxt {
+  color: #2a8bec;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 0;
+}
+.productsContainer .productCard .buyNowBtn {
+  width: 238px;
+  height: 40px;
+  padding: 10px 20px;
+  background-color: transparent;
+  border: 2px solid gold;
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+.productsContainer .productCard .buyNowBtn:hover {
+  border-color: black;
+}
+.productsContainer .productCard .buyNowBtn:active {
+  background-color: gold;
+  transform: scale(0.97);
+}
+
+/*# sourceMappingURL=styles.css.map */

@@ -1,0 +1,292 @@
+{
+
+    "coffeeMakers":
+    [
+        {
+            "id": 0,
+            "trenderTag_text":"15% OFF - CYBERBREWZ",
+            "trenderTag_color":"#2df9f5",
+
+            "name": "K-Duo® Hot & Iced Single Serve & Carafe Coffee Maker (Gen 2)",
+            "imgURL":"src/assets/images/product_0.webp",
+
+            "colorSelection_Imgs":[],
+            "colorSelection_colors":[],
+
+            "starterKit_DiscPrice":"49.99",
+            "starterKit_basePrice":"219.99",
+            "price":"219.99",
+            "disountPrice":"109.99",
+
+            
+            "couponText":"Up TO 50% OFF - CYBERBREWZ ",
+            "couponDisclaimer":"Excludes Keurig Starter Kit",
+            "couponColor":"#27f8f2",
+            "couponAmt":"50",
+
+            "rating":"4.5",
+            "reviewCount":"1646"
+
+        },
+        {
+            "id": 1,
+            "trenderTag_text":"",
+            "trenderTag_color":"",
+
+            "name": "K-Supreme Plus® Special Edition Single Serve Coffee Maker",
+            "imgURL":"src/assets/images/product_1.webp",
+
+            "colorSelection_Imgs":[],
+            "colorSelection_colors":[],
+
+            "starterKit_DiscPrice":"39.99",
+            "starterKit_basePrice":"219.99",
+            "price":"219.99",
+            "disountPrice":"89.99",
+
+            
+            "couponText":"",
+            "couponDisclaimer":"",
+            "couponColor":"",
+            "couponAmt":"",
+
+            "rating":"4.7",
+            "reviewCount":"191"
+
+        },
+        {
+            "id": 2,
+            "trenderTag_text":"",
+            "trenderTag_color":"",
+
+            "name": "K-Iced Plus® Single Serve Coffee Maker",
+            "imgURL":"src/assets/images/product_2.webp",
+
+            "colorSelection_Imgs":[],
+            "colorSelection_colors":[],
+
+            "starterKit_DiscPrice":"29.99",
+            "starterKit_basePrice":"149.99",
+            "price":"149.99",
+            "disountPrice":"59.99",
+
+            
+            "couponText":"",
+            "couponDisclaimer":"",
+            "couponColor":"",
+            "couponAmt":"",
+
+            "rating":"4.5",
+            "reviewCount":"390"
+
+        },
+        {
+            "id": 3,
+            "trenderTag_text":"",
+            "trenderTag_color":"",
+
+            "name": "Keurig® K-Elite® Single Serve Coffee Maker",
+            "imgURL":"src/assets/images/product_3.webp",
+
+            "colorSelection_Imgs":[],
+            "colorSelection_colors":[],
+
+            "starterKit_DiscPrice":"55.99",
+            "starterKit_basePrice":"209.99",
+            "price":"209.99",
+            "disountPrice":"118.99",
+
+            
+            "couponText":"",
+            "couponDisclaimer":"",
+            "couponColor":"",
+            "couponAmt":"",
+
+            "rating":"4.4",
+            "reviewCount":"5572"
+
+        },
+        {
+            "id": 4,
+            "trenderTag_text":"",
+            "trenderTag_color":"",
+
+            "name": "Keurig® K-Classic® Coffee Maker",
+            "imgURL":"src/assets/images/product_4.webp",
+
+            "colorSelection_Imgs":[],
+            "colorSelection_colors":[],
+
+            "starterKit_DiscPrice":"55.99",
+            "starterKit_basePrice":"169.99",
+            "price":"169.99",
+            "disountPrice":"89.99",
+
+            
+            "couponText":"",
+            "couponDisclaimer":"",
+            "couponColor":"",
+            "couponAmt":"",
+
+            "rating":"4.2",
+            "reviewCount":"3395"
+
+        },
+        {
+            "id": 5,
+            "trenderTag_text":"",
+            "trenderTag_color":"",
+
+            "name": "K-Supreme® Single Serve Coffee Maker Gen 2",
+            "imgURL":"src/assets/images/product_5.webp",
+
+            "colorSelection_Imgs":[],
+            "colorSelection_colors":[],
+
+            "starterKit_DiscPrice":"29.99",
+            "starterKit_basePrice":"169.99",
+            "price":"169.99",
+            "disountPrice":"109.99",
+
+            
+            "couponText":"UP TO 50% OFF - CYBERBREWZ",
+            "couponDisclaimer":"Excludes Keurig Starter Kit",
+            "couponColor":"#6B0F0F",
+            "couponAmt":"50",
+
+            "rating":"4.8",
+            "reviewCount":"416"
+
+        },
+        {
+            "id": 6,
+            "trenderTag_text":"",
+            "trenderTag_color":"",
+
+            "name": "K-Mini Plus® Single Serve Coffee Maker",
+            "imgURL":"src/assets/images/product_6.webp",
+
+            "colorSelection_Imgs":[],
+            "colorSelection_colors":[],
+
+            "starterKit_DiscPrice":"29.99",
+            "starterKit_basePrice":"119.99",
+            "price":"119.99",
+            "disountPrice":"55.00",
+
+            
+            "couponText":"",
+            "couponDisclaimer":"",
+            "couponColor":"",
+            "couponAmt":"",
+
+            "rating":"4.0",
+            "reviewCount":"2697"
+
+        },
+        {
+            "id": 7,
+            "trenderTag_text":"",
+            "trenderTag_color":"",
+
+            "name": "K-Mini Mate® Plus Coffee Maker",
+            "imgURL":"src/assets/images/product_7.webp",
+
+            "colorSelection_Imgs":[],
+            "colorSelection_colors":[],
+
+            "starterKit_DiscPrice":"24.99",
+            "starterKit_basePrice":"109.99",
+            "price":"109.99",
+            "disountPrice":"89.99",
+
+            
+            "couponText":"UP TO 50% OFF - CYBERBREWZ",
+            "couponDisclaimer":"Excludes Keurig Starter Kit",
+            "couponColor":"#6B0F0F",
+            "couponAmt":"50",
+
+            "rating":"4.9",
+            "reviewCount":"145"
+
+        },
+        {
+            "id": 8,
+            "trenderTag_text":"",
+            "trenderTag_color":"",
+
+            "name": "K-Mini Mate® Coffee Maker",
+            "imgURL":"src/assets/images/product_8.webp",
+
+            "colorSelection_Imgs":[],
+            "colorSelection_colors":[],
+
+            "starterKit_DiscPrice":"19.99",
+            "starterKit_basePrice":"89.99",
+            "price":"89.99",
+            "disountPrice":"49.99",
+
+            
+            "couponText":"",
+            "couponDisclaimer":"",
+            "couponColor":"",
+            "couponAmt":"",
+
+            "rating":"4.8",
+            "reviewCount":"197"
+
+        },
+        {
+            "id": 9,
+            "trenderTag_text":"",
+            "trenderTag_color":"",
+
+            "name": "K-Slim® Single Serve Coffee Maker",
+            "imgURL":"src/assets/images/product_9.webp",
+
+            "colorSelection_Imgs":[],
+            "colorSelection_colors":[],
+
+            "starterKit_DiscPrice":"55.99",
+            "starterKit_basePrice":"149.99",
+            "price":"149.99",
+            "disountPrice":"79.99",
+
+            
+            "couponText":"",
+            "couponDisclaimer":"",
+            "couponColor":"",
+            "couponAmt":"",
+
+            "rating":"4.1",
+            "reviewCount":"1783"
+
+        },
+        {
+            "id": 10,
+            "trenderTag_text":"",
+            "trenderTag_color":"",
+
+            "name": "Keurig® K-Café® Barista Bar Single Serve Coffee Maker and Frother",
+            "imgURL":"src/assets/images/product_10.webp",
+
+            "colorSelection_Imgs":[],
+            "colorSelection_colors":[],
+
+            "starterKit_DiscPrice":"29.99",
+            "starterKit_basePrice":"139.99",
+            "price":"139.99",
+            "disountPrice":"109.99",
+
+            
+            "couponText":"UP TO 50% OFF - CYBERBREWZ",
+            "couponDisclaimer":"Excludes Keurig Starter Kit",
+            "couponColor":"#6B0F0F",
+            "couponAmt":"50",
+
+            "rating":"4.7",
+            "reviewCount":"282"
+
+        }
+    ]
+}

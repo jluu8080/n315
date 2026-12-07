@@ -1,0 +1,24 @@
+{
+  "name": "finalproject",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sass": "sass --watch src/sass/styles.scss css/styles.css",
+    "dev:all2": "concurrently --names dev,build,sass --prefix-colors magenta,blue,green \"npm run dev\" \"vite build --watch\" \"npm run sass\""
+  },
+  "devDependencies": {
+    "@vitejs/devtools": "^0.8.3",
+    "@vitejs/devtools-rolldown": "^0.8.3",
+    "@vitejs/devtools-vite": "^0.8.3",
+    "concurrently": "^10.1.0",
+    "sass": "^1.108.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "firebase": "^13.4.0"
+  }
+}
