@@ -1,20 +1,38 @@
+@font-face {
+    font-family: outfit_regular;
+    src: url("fonts/Outfit/static/Outfit-Regular.ttf");
+}
+
+@font-face {
+    font-family: outfit_thin;
+    src: url("public/fonts/Outfit/static/Outfit-Thin.ttf");
+}
+
 * {
  margin: 0;
  padding: 0;
  box-sizing: border-box;
 }
 html, body {
- height: 100%
+ height: 100%;
+ font-family: outfit_regular;
 }
 h1, h2, h3, h4, h5, h6, p {
  margin-bottom: 16px
 }
 
-header
+// Icon image paths are relative to css/styles.css (the compiled file)
+.supportIcon
 {
-    width: 1280px;
+    background-image: url("../src/assets/icons/supportIcon.png");
+}
 
-    padding-top: 40px;
-    padding-left: 40px;
-    padding-right: 40px;
+.accountIcon
+{
+    background-image: url("../src/assets/icons/accountIcon.png");
+}
+
+.cartIcon
+{
+    background-image: url("../src/assets/icons/cartIcon.png");
 }

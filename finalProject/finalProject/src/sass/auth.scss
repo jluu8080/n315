@@ -1,0 +1,207 @@
+.signInPage,
+.createAccountPage
+{
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    .logoContainer
+    {
+        display:flex;
+        justify-content: center;
+
+        margin-top: 20px;
+        margin-bottom: 73px;
+
+        // background-color: lightblue;
+
+        .logo
+        {
+            img
+            {
+
+            }
+        }
+    }
+
+    .authSection
+    {
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        gap: 90px;
+
+        &_left
+        {
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+
+            // gap: 152px;
+        }
+
+        &_content
+        {
+            display:flex;
+            flex-direction: column;
+            // justify-content: center;
+            align-items: center;
+        }
+
+        &_title
+        {
+            text-align: center;
+        }
+
+        &_inputsContainer
+        {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+
+            margin-top: 20px;
+            margin-bottom: 16px;
+        }
+
+        &_passwordInput,
+        &_emailInput
+        {  
+            width: 320px;
+            height: 52px;
+
+            padding: 20px;
+
+            border: 1px solid #3b2a2f;
+            border-radius: 30px;
+
+            // background-color: lightblue;
+            
+        }
+
+        &_authBtn
+        {
+            width: 320px;
+            height: 52px;
+
+            color: white;
+            text-transform: uppercase;
+
+            background-color: #3b2a2f;
+
+            border-color: transparent;
+            border-radius: 30px;
+
+        }
+
+        &_error
+        { 
+            color: #c0392b; 
+            font-size: 14px;
+        }
+
+        &_redirect
+        {
+
+            a,p
+            {
+                margin: 0
+            }
+        }
+
+        &_disclaimer
+        {
+            a
+            {
+
+            }
+        }
+
+        &_right
+        {
+
+        }
+
+        &_img
+        {
+            width: 290px;
+            height: 430px;
+        }
+    }
+
+    .disclaimer
+    {
+        width: 35ch;
+
+        text-align: center;
+        margin-left: 302px;
+
+        a
+        {
+            color: inherit;
+        }
+    }
+}
+
+
+@media (max-width: 900px)
+{
+    .signInPage,
+    .createAccountPage
+    {
+        .logoContainer
+        {
+            margin-bottom: 40px;
+        }
+
+        .authSection
+        {
+            flex-direction: column;
+            gap: 40px;
+
+            &_passwordInput,
+            &_emailInput,
+            &_authBtn
+            {
+                width: 100%;
+                max-width: 320px;
+            }
+
+            &_inputsContainer
+            {
+                width: 100%;
+                align-items: center;
+            }
+
+            &_img
+            {
+                width: 220px;
+                height: auto;
+            }
+        }
+
+        .disclaimer
+        {
+            width: 100%;
+            max-width: 35ch;
+
+            margin: 30px auto;
+        }
+    }
+}
+
+@media (max-width: 600px)
+{
+    .signInPage,
+    .createAccountPage
+    {
+        .authSection
+        {
+            &_left,
+            &_content
+            {
+                width: 100%;
+            }
+        }
+    }
+}

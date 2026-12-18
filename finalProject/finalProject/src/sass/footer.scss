@@ -1,0 +1,369 @@
+.homeFooter
+{
+    width: 1500px;
+    max-width: 100%;
+    margin: 40px auto 0;
+
+    color: #212529;
+
+    // Your global p rule adds margin-bottom: 16px, so reset it in here
+    p
+    {
+        margin-bottom: 0;
+    }
+
+    a
+    {
+        color: #212529;
+        text-decoration: none;
+
+        &:hover
+        {
+            text-decoration: underline;
+        }
+    }
+
+    &_info
+    {
+        background-color: #faf7f4;
+
+        padding: 30px 60px 30px;
+        margin-bottom: 30px;
+
+        color: #3b2a2a;
+    }
+
+    &_infoTitle
+    {
+        text-align: center;
+        font-size: 30px;
+        font-weight: 700;
+
+        margin-bottom: 24px;
+    }
+
+    &_infoBtns
+    {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+
+        margin-bottom: 30px;
+    }
+
+    a.homeFooter_infoBtn
+    {
+        width: 210px;
+        min-height: 40px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        padding: 6px 12px;
+
+        border-radius: 15px;
+        background-color: #3b2a2a;
+        color: #fff;
+
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        text-align: center;
+
+        transition: background-color 0.2s ease, transform 0.2s ease;
+
+        &:hover
+        {
+            background-color: #5a4040;
+            transform: translateY(-2px);
+            text-decoration: none;
+        }
+    }
+
+    &_infoContent
+    {
+        max-width: 840px;
+        margin: 0 auto;
+
+        font-size: 13px;
+        line-height: 20px;
+
+        h3
+        {
+            font-size: 22px;
+            font-weight: 500;
+
+            margin: 24px 0 10px;
+        }
+
+        p
+        {
+            margin-bottom: 10px;
+        }
+
+        ul
+        {
+            padding-left: 30px;
+            margin-bottom: 10px;
+        }
+    }
+
+    &_question
+    {
+        font-weight: 700;
+        margin-bottom: 0 !important;
+    }
+
+    a.homeFooter_infoLink
+    {
+        color: #1a5fb4;
+
+        &:hover
+        {
+            color: #0b3d7a;
+            text-decoration: underline;
+        }
+    }
+
+    &_topBar
+    {
+        width: 100%;
+        height: 72px;
+        background-color: #3b2a2a;
+        color: #fff;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        padding: 0 36px;
+
+        font-size: 18px;
+
+        a
+        {
+            color: #fff;
+        }
+    }
+
+    &_topLeft
+    {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+    }
+
+    &_findStore
+    {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    &_icon
+    {
+        width: 24px;
+        height: 24px;
+
+        object-fit: contain;
+        display: block;
+    }
+
+    &_countryWrap
+    {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    &_flag
+    {
+        width: 42px;
+        height: 42px;
+
+        object-fit: cover;
+        border-radius: 50%;
+        border: 1px solid #ddd;
+    }
+
+    &_social
+    {
+        display: flex;
+        align-items: center;
+        gap: 26px;
+
+        margin-right: 150px;
+    }
+
+    &_columns
+    {
+        display: grid;
+        grid-template-columns: 1fr 1fr 0.95fr 1fr;
+        gap: 20px;
+
+        padding: 18px 18px 40px;
+    }
+
+    &_col
+    {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        font-size: 17px;
+    }
+
+    &_heading
+    {
+        font-size: 24px;
+        font-weight: 400;
+
+        margin-bottom: 22px;
+
+        &--spaced
+        {
+            margin-top: 38px;
+        }
+    }
+
+    &_mailingTxt
+    {
+        line-height: 28px;
+        margin-bottom: 44px !important;
+    }
+
+    &_signup
+    {
+        width: 328px;
+        height: 47px;
+
+        display: flex;
+
+        input
+        {
+            width: 215px;
+            height: 100%;
+
+            padding: 0 18px;
+            border: 1px solid #ccc;
+            border-right: none;
+
+            font-family: inherit;
+            font-size: 17px;
+        }
+
+        button
+        {
+            width: 113px;
+            height: 100%;
+
+            background-color: #fff;
+            border: 2px solid #f5c518;
+
+            font-family: inherit;
+            font-size: 17px;
+            font-weight: 500;
+            white-space: nowrap;
+
+            cursor: pointer;
+        }
+    }
+
+    &_country
+    {
+        width: fit-content;
+
+        padding: 8px 4px;
+        border: none;
+        background-color: transparent;
+
+        font-family: inherit;
+        font-size: 18px;
+    }
+
+    &_bottom
+    {
+        border-top: 1px solid #ddd;
+
+        padding: 26px 0 30px;
+
+        text-align: center;
+        font-size: 15px;
+        font-style: italic;
+
+        a
+        {
+            margin: 0 8px;
+        }
+    }
+
+    &_trademark
+    {
+        margin-top: 60px !important;
+    }
+}
+
+// Responsive
+@media (max-width: 1024px)
+{
+    .homeFooter
+    {
+        &_social
+        {
+            margin-right: 0;
+        }
+
+        &_columns
+        {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+}
+
+@media (max-width: 600px)
+{
+    .homeFooter
+    {
+        &_topBar
+        {
+            height: auto;
+            flex-direction: column;
+            gap: 12px;
+
+            padding: 18px;
+        }
+
+        &_topLeft
+        {
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        &_dot
+        {
+            display: none;
+        }
+
+        &_columns
+        {
+            grid-template-columns: 1fr;
+        }
+
+        &_info
+        {
+            padding: 24px 18px;
+        }
+
+        &_signup
+        {
+            width: 100%;
+
+            input
+            {
+                flex: 1;
+            }
+        }
+    }
+}

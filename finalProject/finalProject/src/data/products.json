@@ -25,7 +25,8 @@
             "couponAmt":"50",
 
             "rating":"4.5",
-            "reviewCount":"1646"
+            "reviewCount":"1646",
+            "toggleCart":false
 
         },
         {
@@ -51,7 +52,8 @@
             "couponAmt":"",
 
             "rating":"4.7",
-            "reviewCount":"191"
+            "reviewCount":"191",
+            "toggleCart":false
 
         },
         {
@@ -77,7 +79,8 @@
             "couponAmt":"",
 
             "rating":"4.5",
-            "reviewCount":"390"
+            "reviewCount":"390",
+            "toggleCart":false
 
         },
         {
@@ -103,7 +106,8 @@
             "couponAmt":"",
 
             "rating":"4.4",
-            "reviewCount":"5572"
+            "reviewCount":"5572",
+            "toggleCart":false
 
         },
         {
@@ -129,7 +133,8 @@
             "couponAmt":"",
 
             "rating":"4.2",
-            "reviewCount":"3395"
+            "reviewCount":"3395",
+            "toggleCart":false
 
         },
         {
@@ -155,7 +160,8 @@
             "couponAmt":"50",
 
             "rating":"4.8",
-            "reviewCount":"416"
+            "reviewCount":"416",
+            "toggleCart":false
 
         },
         {
@@ -181,7 +187,8 @@
             "couponAmt":"",
 
             "rating":"4.0",
-            "reviewCount":"2697"
+            "reviewCount":"2697",
+            "toggleCart":false
 
         },
         {
@@ -207,7 +214,8 @@
             "couponAmt":"50",
 
             "rating":"4.9",
-            "reviewCount":"145"
+            "reviewCount":"145",
+            "toggleCart":false
 
         },
         {
@@ -233,7 +241,8 @@
             "couponAmt":"",
 
             "rating":"4.8",
-            "reviewCount":"197"
+            "reviewCount":"197",
+            "toggleCart":false
 
         },
         {
@@ -259,7 +268,8 @@
             "couponAmt":"",
 
             "rating":"4.1",
-            "reviewCount":"1783"
+            "reviewCount":"1783",
+            "toggleCart":false
 
         },
         {
@@ -285,7 +295,8 @@
             "couponAmt":"50",
 
             "rating":"4.7",
-            "reviewCount":"282"
+            "reviewCount":"282",
+            "toggleCart":false
 
         }
     ]

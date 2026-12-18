@@ -1,0 +1,272 @@
+.cartPage
+{
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    color: #2b1b12;
+
+    .returnsBanner
+    {
+        width: 100%;
+        max-width: 1280px;
+        min-height: 76px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 14px;
+
+        margin: 50px auto 0;
+        padding: 16px 24px;
+
+        border-radius: 40px;
+        background-color: #e8efe1;
+
+        &_icon
+        {
+            width: 38px;
+            height: 38px;
+            flex-shrink: 0;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            border-radius: 50%;
+            background-color: #5f9a4f;
+            color: #fff;
+
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        &_txt
+        {
+            margin: 0;
+
+            color: #462915;
+            font-size: 28px;
+            font-weight: bold;
+            text-align: center;
+        }
+    }
+
+    // "0 ITEMS" + heading
+    .cartSummary
+    {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        margin-top: 110px;
+        margin-bottom: 60px;
+
+        text-align: center;
+
+        &_count
+        {
+            margin-bottom: 6px;
+
+            font-size: 18px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        &_title
+        {
+            margin: 0;
+
+            font-size: 38px;
+            font-weight: 400;
+        }
+    }
+
+    .cartItems
+    {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .cartItem
+    {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+
+        padding: 16px;
+
+        border: 1px solid #c9bfb8;
+        border-radius: 15px;
+
+        &_img
+        {
+            width: 120px;
+            height: 100px;
+            flex-shrink: 0;
+
+            object-fit: contain;
+        }
+
+        &_info
+        {
+            flex: 1;
+
+            p
+            {
+                margin: 0;
+            }
+        }
+
+        &_name
+        {
+            font-size: 18px;
+            color: #393939;
+        }
+
+        &_price
+        {
+            margin-top: 6px !important;
+
+            color: red;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        &_basePrice
+        {
+            color: #6c6c6e;
+            font-size: 14px;
+            text-decoration: line-through;
+        }
+
+        &_removeBtn
+        {
+            padding: 10px 20px;
+
+            background-color: transparent;
+            border: 2px solid gold;
+
+            font-family: inherit;
+            font-size: 16px;
+            cursor: pointer;
+
+            &:hover
+            {
+                border-color: black;
+            }
+        }
+    }
+
+    .cartFooter
+    {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        margin-top: 24px;
+        margin-bottom: 60px;
+
+        &_subtotal
+        {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        &_emptyBtn
+        {
+            padding: 14px 30px;
+
+            color: white;
+            text-transform: uppercase;
+
+            background-color: #3b2a2f;
+            border-color: transparent;
+            border-radius: 30px;
+
+            font-family: inherit;
+            cursor: pointer;
+        }
+    }
+}
+
+@media (max-width: 1024px)
+{
+    .cartPage
+    {
+        .returnsBanner
+        {
+            &_txt
+            {
+                font-size: 22px;
+            }
+        }
+
+        .cartSummary
+        {
+            margin-top: 70px;
+
+            &_title
+            {
+                font-size: 30px;
+            }
+        }
+    }
+}
+
+@media (max-width: 600px)
+{
+    .cartPage
+    {
+        padding: 0 12px;
+
+        .returnsBanner
+        {
+            margin-top: 24px;
+            border-radius: 20px;
+
+            &_icon
+            {
+                width: 30px;
+                height: 30px;
+                font-size: 16px;
+            }
+
+            &_txt
+            {
+                font-size: 17px;
+            }
+        }
+
+        .cartSummary
+        {
+            margin-top: 40px;
+            margin-bottom: 36px;
+
+            &_count
+            {
+                font-size: 15px;
+            }
+
+            &_title
+            {
+                font-size: 24px;
+            }
+        }
+
+        .cartItem
+        {
+            flex-direction: column;
+            text-align: center;
+            gap: 12px;
+        }
+
+        .cartFooter
+        {
+            flex-direction: column;
+            gap: 16px;
+        }
+    }
+}

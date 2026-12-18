@@ -1,16 +1,29 @@
 header
 {
-    max-width: 1280px;
-    padding: 30px 40px;
+    width: 100%;
+    display:flex;
+    flex-direction: column;
 
     nav
     {
         width: 100%;
-        background-color: salmon;
+
+        margin: 0 auto;
+
+        background-color: #ede8e4;
+
+        padding-top: 40px;
+        padding-left: 40px;
+        padding-right: 40px;
 
         .navTop
         {
             width: 100%;
+            display:flex;
+            align-items: center;
+            justify-content: space-between;
+
+            
 
             .logo
             {
@@ -27,6 +40,7 @@ header
             .searchField
             {
                 width: 600px;
+                max-width: 100%;
                 height: 40px;
                 background-color: #fff;
 
@@ -45,14 +59,16 @@ header
 
 
                     background-image: url("../src/assets/icons/searchIcon.png");
+                    background-repeat: no-repeat;
                     background-position: center;
                     background-size: contain;
+                    flex-shrink: 0;
 
                 }
 
                 #searchInput
                 {
-                    width: 543px;
+                    flex: 1;
                     height: 100%;
                     border-color: transparent;
                     // border-top-right-radius: 15px;
@@ -60,89 +76,101 @@ header
                 }
             }
 
-            .left
+            .freeShippingTxt
             {
-                .freeShippingTxt
-                {
-
-                }
-
-                .navBtns
-                {
-                    .supportBtn
-                    {
-
-                    }
-
-                    .accountBtn
-                    {
-
-                    }
-
-                    .cartBtn
-                    {
-
-                    }
-                }
+                margin: 0;
+                font-family: outfit_thin;
+                font-weight: bold;
             }
+
+            // Shared styles for all nav buttons
+            .navBtn
+            {
+                display:flex;
+                flex-direction: column;
+                align-items: center;
+
+                text-decoration: none;
+
+                position: relative;
+
+                &_icon
+                {
+                    width: 55px;
+                    height: 55px;
+
+                    object-fit: contain;
+                    object-position: center bottom;
+
+                    // background-color: lightgreen;
+                }
+
+                &_txt
+                {
+
+                }
+
+                &.cartBtn
+                    {
+                        .cartCount
+                        {
+                            position: absolute;
+                            top: -6px;
+                            right: -8px;
+
+                            min-width: 22px;
+                            height: 22px;
+
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+
+                            padding: 0 6px;
+
+                            border-radius: 11px;
+                            background-color: #462915;
+                            color: #fff;
+
+                            font-size: 12px;
+                            font-weight: bold;
+                        }
+                    }
+            }
+
+
         }
 
         .navBottom
         {
+            height: 50px;
+
+            display:flex;
+            justify-content: space-between;
+
+            // background-color: lightsalmon;
+
             .categoryLinks
             {
+                width: 100%;
+                height: 100%;
+
+                display:flex;
+                align-items: center;
+                gap: 20px;
+
                 a
                 {
-
+                    color: #462915;
+                    font-size: 16x;
+                    text-decoration: none;
                 }
 
-                .coffeeMakers
+                a:hover
                 {
 
-                }
-
-                .kCupsPods
-                {
-
-                }
-
-                .groundCoffee
-                {
-
-                }
-
-                .creamers
-                {
-
-                }
-
-                .accessories
-                {
-
-                }
-
-                .deals
-                {
-
-                }
-
-                .recipesAndMore
-                {
-
-                }
-
-                .outlet
-                {
-
-                }
-
-                .sustainability
-                {
-
-                }
-
-                .perks
-                {
+                    border-radius: 25px;
+                    background-color: #fefeff;
+                    padding: 16px;
 
                 }
             }
@@ -151,29 +179,158 @@ header
 
     .dealsContainer
     {
+        width: 100%;
+
+        display: flex;
+        justify-content: space-around;
+
+        margin-top: 18px;
+
+        background-color: white;
+
         .dealCard
         {
-            .dealCardContent
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+
+            color: #4d4946;
+
+            &_content
             {
-                .trenderTag
+                width: 300px;
+                height:62px;
+
+                display:flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+
+                font-size: 12px;
+
+                border-radius:15px;
+                background-color: #ece9e4;
+
+                p
                 {
-
-                }
-
-                .dealDesc
-                {
-
-                }
-
-                .endingDate
-                {
-
+                    margin: 0;
                 }
             }
 
-            .seeDetails
+            &_dealDesc
             {
 
+            }
+
+            &_useCode
+            {
+
+            }
+
+            &_endingDate
+            {
+
+            }
+
+            &_seeDetails
+            {
+                background-color: transparent;
+                border-color: transparent;
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+
+@media (max-width: 1024px)
+{
+    header
+    {
+        nav
+        {
+            padding-top: 24px;
+            padding-left: 20px;
+            padding-right: 20px;
+
+            .navTop
+            {
+                flex-wrap: wrap;
+                gap: 16px;
+
+                .searchField
+                {
+                    order: 5; 
+                    width: 100%;
+                }
+            }
+
+            .navBottom
+            {
+                overflow-x: auto;
+
+                .categoryLinks
+                {
+                    width: max-content;
+                    white-space: nowrap;
+                }
+            }
+        }
+
+        .dealsContainer
+        {
+            flex-wrap: wrap;
+            gap: 16px;
+            padding: 0 20px;
+        }
+    }
+}
+
+@media (max-width: 600px)
+{
+    header
+    {
+        nav
+        {
+            .navTop
+            {
+                .logo
+                {
+                    width: 130px;
+                    height: 22px;
+                }
+
+                .freeShippingTxt
+                {
+                    display: none;
+                }
+
+                .navBtn
+                {
+                    &_icon
+                    {
+                        width: 36px;
+                        height: 36px;
+                    }
+                }
+            }
+        }
+
+        .dealsContainer
+        {
+            flex-direction: column;
+            align-items: center;
+
+            .dealCard
+            {
+                width: 100%;
+
+                &_content
+                {
+                    width: 100%;
+                    max-width: 300px;
+                }
             }
         }
     }

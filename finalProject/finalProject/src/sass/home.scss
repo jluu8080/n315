@@ -1,134 +1,159 @@
-.productsContainer
+.homePage
 {
-    .productCard
+    // background-color: lightblue;
+
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+    .productsContainer
     {
-        position: relative;
-        width: 280px;
-        height: 765px;
-        // background-color: lightcoral;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, 280px);
+        justify-content: center;
+        gap: 20px;
 
-        display:flex;
-        flex-direction: column;
-        align-items: center;
-        // justify-content: space-between;
+        margin-top: 30px;
+        margin-bottom: 30px;
 
-        padding-left: 12px;
-        padding-right: 12px;
-        padding-bottom: 22px; 
-
-        gap: 15px;
-        box-shadow: 0 1px 6px rgba(0, 0, 0, 0.40);
-
-        .trenderTag
+        .productCard
         {
-            max-width: 164px;
-            height: 20px;
-
-            border-radius: 5px;
-            padding-top: 3px;
-            padding-bottom: 3px;
-            padding-left: 8px;
-            padding-right: 8px;
-
-            display:flex;
-            align-items: center;
-            
-            position: absolute;
-            top: 0;
-            left: 0;
-
-            p
-            {
-                font-size: 10px;
-                text-align: center;
-                margin:0;
-            }
-        }
-
-        .productImage
-        {
-            margin-top: 94px;
-
-            width: 256px;
-            height: 207px;
             position: relative;
-
-            img
-            {
-                width: 100%;
-                height: 100%;
-            }
-        }
-
-        .productColors
-        {
-            width: 250px;
-            height: 30px;
-            background-color: lightgray;
-
-            // .colorSelection
-            // {
-
-            // }
-        }
-
-        .productName
-        {
-            width: 256px;
-            height: 40px;
-
-            color: #393939;
-        }
-
-        .productPricing
-        {
-            width: 256px;
-            min-height: 87px;
+            width: 280px;
+            height: 765px;
+            // background-color: lightcoral;
 
             display:flex;
             flex-direction: column;
+            align-items: center;
+            // justify-content: space-between;
 
-            .price_withStarterKit,
-            .price_siteDeal
+            padding-left: 12px;
+            padding-right: 12px;
+            padding-bottom: 22px; 
+
+            gap: 15px;
+            box-shadow: 0 1px 6px rgba(0, 0, 0, 0.40);
+            > * { flex-shrink: 0; }
+
+            &_trenderTag
+            {
+                max-width: 200px;
+                width: max-content;
+                height: auto;
+                letter-spacing: 0.5px;
+
+                border-radius: 5px;
+                padding-top: 3px;
+                padding-bottom: 3px;
+                padding-left: 8px;
+                padding-right: 8px;
+
+                display:flex;
+                align-items: center;
+
+                font-weight: bold;
+                letter-spacing: 1px;
+                
+                position: absolute;
+                top: 0;
+                left: 0;
+
+                margin-left: 2px;
+
+                p
+                {
+                    font-size: 10px;
+                    text-align: center;
+                    margin:0;
+                }
+            }
+
+            &_image
+            {
+                margin-top: 94px;
+
+                width: 256px;
+                height: 207px;
+                position: relative;
+
+                img
+                {
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+
+            &_colors
+            {
+                width: 250px;
+                height: 30px;
+                background-color: lightgray;
+            }
+
+            // &_colorSelection
+            // {
+
+            // }
+
+            &_name
+            {
+                width: 256px;
+                height: 40px;
+
+                color: #393939;
+            }
+
+            &_pricing
+            {
+                width: 256px;
+                min-height: 87px;
+
+                display:flex;
+                flex-direction: column;
+            }
+
+            &_priceStarterKit,
+            &_priceSiteDeal
             {
                 width: 100%;
                 height: 40px;
-                background-color: lightgreen;
+                // background-color: lightgreen;
 
                 display:flex;
                 align-items: center;
                 gap: 22px;
-
-                .pricing
-                {
-
-                    .discPrice
-                    {
-                        color: red;
-                        font-size: 18px;
-                        font-weight: bold;
-                        margin:0;
-                    }
-
-                    .basePrice
-                    {
-                        color: #6c6c6e;
-                        font-size: 14px;
-                        text-decoration: line-through;
-                        margin:0;
-                    }
-                }
-
-                .pricingDesc
-                {
-                    color: #474646;
-                    font-weight: 600;
-                    margin:0;
-
-                }
             }
 
-            .dividerLine
+            // &_priceAmounts
+            // {
+
+            // }
+
+            &_discPrice
+            {
+                // color: red;
+                font-size: 18px;
+                font-weight: bold;
+                margin:0;
+            }
+
+            &_basePrice
+            {
+                color: #6c6c6e;
+                font-size: 14px;
+                text-decoration: line-through;
+                margin:0;
+            }
+
+            &_pricingDesc
+            {
+                color: #474646;
+                font-weight: 600;
+                margin:0;
+            }
+
+            &_pricingDivider
             {
                 background-color: #6c6c6e;
                 width: 100%;
@@ -136,16 +161,19 @@
 
                 margin-top: 6px;
                 margin-bottom: 6px;
+                flex-shrink: 0;
             }
 
-        }
+            &_coupon
+            {
+                width: 256px;
+                background-color: lightpink;
 
-        .couponTag
-        {
-            width: 256px;
-            background-color: lightpink;
+                border-radius: 10px;
+                overflow: hidden;
+            }
 
-            .couponBanner
+            &_couponBanner
             {
                 width: 55px;
                 height: 20px;
@@ -158,37 +186,36 @@
                     text-align: center;
                     margin:0;
                 }
-
             }
 
-            .couponTXT
+            &_couponTxt
             {
                 color: #540101;
-
-                .couponDisclaimer
-                {
-                    font-size: 12px;
-                }
             }
-        }
 
-        .productRatingContainer
-        {
-            width: 100%;
+            &_couponDisclaimer
+            {
+                font-size: 12px;
+            }
 
-            display:flex;
-            align-items: center;
-            text-align: center;
+            &_rating
+            {
+                width: 100%;
 
-            gap: 5px;
+                display:flex;
+                align-items: center;
+                text-align: center;
 
-            color: #393939;
-            font-size: 18px;
-            background-color: lightblue;
+                gap: 5px;
 
-            p{margin:0}
+                color: #393939;
+                font-size: 18px;
+                // background-color: lightblue;
 
-            .stars 
+                p{margin:0}
+            }
+
+            &_stars 
             {
                 --percent: calc(var(--rating) / 5 * 100%);
                 background: linear-gradient(90deg, #f5a623 var(--percent), #ccc var(--percent));
@@ -197,61 +224,103 @@
                 color: transparent;
             }
 
-        }
+            &_freeShippingIcon
+            {
+                margin-right: auto;
+                margin-left: 10px;
+            }
 
-        .freeShippingIcon
-        {
-            margin-right: auto;
-            margin-left: 10px;
-        }
+            &_compare
+            {
+                width: 100%;
+                display:flex;
+                align-items: center;
+            }
 
-        .compareCheckBoxContainer
-        {
-            width: 100%;
-            display:flex;
-            align-items: center;
-            
-            .compareCheckBox
+            &_compareCheckBox
             {
                 width: 20px;
                 height: 20px;
                 margin-right: 5px;
             }
 
-            .compareTxt
+            &_compareTxt
             {
                 color: #2a8bec;
                 font-size: 14px;
                 font-weight: bold;
                 margin:0;
             }
+
+            &_buyNowBtn
+            {
+                width: 238px;
+                height: 40px;
+
+                padding: 10px 20px;
+
+                background-color: transparent;
+                border: 2px solid gold;
+                text-align: center;
+
+                font-size: 16px;
+                // font-weight: bold;
+
+                margin-bottom: 25px;
+
+                &:hover
+                {
+                    border-color: black;
+                }
+
+                &:active
+                {
+                    background-color: gold;
+                    transform: scale(0.97);   // slight "pushed in" feel
+                }
+            }
         }
 
-        .buyNowBtn
+        .promoTile
         {
-            width: 238px;
-            height: 40px;
+            width: 280px;
+            height: 765px;
 
-            padding: 10px 20px;
+            display: block;
+            overflow: hidden;
 
-            background-color: transparent;
-            border: 2px solid gold;
-            text-align: center;
-
-            font-size: 16px;
-            // font-weight: bold;
-
-            margin-bottom: 25px;
-
-            &:hover
+            &_img
             {
-                border-color: black;
+                width: 100%;
+                height: 100%;
+
+                object-fit: cover;
+                display: block;
             }
+        }
+    }
+}
 
-            &:active
+
+@media (max-width: 600px)
+{
+    .homePage
+    {
+        padding: 0 10px;
+
+        .productsContainer
+        {
+            grid-template-columns: 280px;
+            gap: 16px;
+
+            .promoTile
             {
-                background-color: gold;
-                transform: scale(0.97);   // slight "pushed in" feel
+                height: auto;
+
+                &_img
+                {
+                    height: auto;
+                }
             }
         }
     }
