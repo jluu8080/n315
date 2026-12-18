@@ -139,7 +139,7 @@ class product
           <p class="productCard_reviews">${this.reviewCount}</p>
         </div>
 
-        <img class="productCard_freeShippingIcon" src="../src/assets/icons/freeShippingIcon.png"/>
+        <img class="productCard_freeShippingIcon" src="icons/freeShippingIcon.png"/>
 
         <div class="productCard_compare">
           <input type="checkbox" name="compareCheckBox" class="productCard_compareCheckBox">
@@ -285,7 +285,7 @@ function loadProducts()
       const promo = document.createElement("a");
       promo.href = "#";
       promo.className = "promoTile";
-      promo.innerHTML = `<img src="src/assets/images/priceLockImage.avif" alt="Price Lock Image 2027" class="promoTile_img">`;
+      promo.innerHTML = `<img src="images/priceLockImage.avif" alt="Price Lock Image 2027" class="promoTile_img">`;
       productContainer.appendChild(promo);
     }
   }
@@ -355,8 +355,8 @@ const accountBtn = document.querySelector(".accountBtn");
 const accountImg = accountBtn?.querySelector(".navBtn_icon");
 
 const ICONS = {
-  loggedOut: "src/assets/icons/accountIcon.png",
-  loggedIn:  "src/assets/icons/signOutIcon.png",
+  loggedOut: "icons/accountIcon.png",
+  loggedIn:  "icons/signOutIcon.png",
 };
 
 if (accountBtn && accountImg) {

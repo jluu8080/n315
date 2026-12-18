@@ -1,11 +1,11 @@
 @font-face {
     font-family: outfit_regular;
-    src: url("fonts/Outfit/static/Outfit-Regular.ttf");
+    src: url("../fonts/Outfit/static/Outfit-Regular.ttf")
 }
 
 @font-face {
     font-family: outfit_thin;
-    src: url("public/fonts/Outfit/static/Outfit-Thin.ttf");
+    src: url("../fonts/Outfit/static/Outfit-Thin.ttf")
 }
 
 * {
@@ -24,15 +24,15 @@ h1, h2, h3, h4, h5, h6, p {
 // Icon image paths are relative to css/styles.css (the compiled file)
 .supportIcon
 {
-    background-image: url("../src/assets/icons/supportIcon.png");
+    background-image: url("/icons/supportIcon.png");
 }
 
 .accountIcon
 {
-    background-image: url("../src/assets/icons/accountIcon.png");
+    background-image: url("/icons/accountIcon.png");
 }
 
 .cartIcon
 {
-    background-image: url("../src/assets/icons/cartIcon.png");
+    background-image: url("/icons/cartIcon.png");
 }

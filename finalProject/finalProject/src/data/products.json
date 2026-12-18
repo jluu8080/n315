@@ -8,7 +8,7 @@
             "trenderTag_color":"#2df9f5",
 
             "name": "K-Duo® Hot & Iced Single Serve & Carafe Coffee Maker (Gen 2)",
-            "imgURL":"src/assets/images/product_0.webp",
+            "imgURL":"images/product_0.webp",
 
             "colorSelection_Imgs":[],
             "colorSelection_colors":[],
@@ -35,7 +35,7 @@
             "trenderTag_color":"",
 
             "name": "K-Supreme Plus® Special Edition Single Serve Coffee Maker",
-            "imgURL":"src/assets/images/product_1.webp",
+            "imgURL":"images/product_1.webp",
 
             "colorSelection_Imgs":[],
             "colorSelection_colors":[],
@@ -62,7 +62,7 @@
             "trenderTag_color":"",
 
             "name": "K-Iced Plus® Single Serve Coffee Maker",
-            "imgURL":"src/assets/images/product_2.webp",
+            "imgURL":"images/product_2.webp",
 
             "colorSelection_Imgs":[],
             "colorSelection_colors":[],
@@ -89,7 +89,7 @@
             "trenderTag_color":"",
 
             "name": "Keurig® K-Elite® Single Serve Coffee Maker",
-            "imgURL":"src/assets/images/product_3.webp",
+            "imgURL":"images/product_3.webp",
 
             "colorSelection_Imgs":[],
             "colorSelection_colors":[],
@@ -116,7 +116,7 @@
             "trenderTag_color":"",
 
             "name": "Keurig® K-Classic® Coffee Maker",
-            "imgURL":"src/assets/images/product_4.webp",
+            "imgURL":"images/product_4.webp",
 
             "colorSelection_Imgs":[],
             "colorSelection_colors":[],
@@ -143,7 +143,7 @@
             "trenderTag_color":"",
 
             "name": "K-Supreme® Single Serve Coffee Maker Gen 2",
-            "imgURL":"src/assets/images/product_5.webp",
+            "imgURL":"images/product_5.webp",
 
             "colorSelection_Imgs":[],
             "colorSelection_colors":[],
@@ -170,7 +170,7 @@
             "trenderTag_color":"",
 
             "name": "K-Mini Plus® Single Serve Coffee Maker",
-            "imgURL":"src/assets/images/product_6.webp",
+            "imgURL":"images/product_6.webp",
 
             "colorSelection_Imgs":[],
             "colorSelection_colors":[],
@@ -197,7 +197,7 @@
             "trenderTag_color":"",
 
             "name": "K-Mini Mate® Plus Coffee Maker",
-            "imgURL":"src/assets/images/product_7.webp",
+            "imgURL":"images/product_7.webp",
 
             "colorSelection_Imgs":[],
             "colorSelection_colors":[],
@@ -224,7 +224,7 @@
             "trenderTag_color":"",
 
             "name": "K-Mini Mate® Coffee Maker",
-            "imgURL":"src/assets/images/product_8.webp",
+            "imgURL":"images/product_8.webp",
 
             "colorSelection_Imgs":[],
             "colorSelection_colors":[],
@@ -251,7 +251,7 @@
             "trenderTag_color":"",
 
             "name": "K-Slim® Single Serve Coffee Maker",
-            "imgURL":"src/assets/images/product_9.webp",
+            "imgURL":"images/product_9.webp",
 
             "colorSelection_Imgs":[],
             "colorSelection_colors":[],
@@ -278,7 +278,7 @@
             "trenderTag_color":"",
 
             "name": "Keurig® K-Café® Barista Bar Single Serve Coffee Maker and Frother",
-            "imgURL":"src/assets/images/product_10.webp",
+            "imgURL":"images/product_10.webp",
 
             "colorSelection_Imgs":[],
             "colorSelection_colors":[],

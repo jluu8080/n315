@@ -50,9 +50,9 @@ export default function homeFooter()
         </div>
         <div class="homeFooter_social">
           <p>Follow Us</p>
-          <a href="#"><img src="src/assets/icons/twitterIcon.png" alt="X/Twitter" class="homeFooter_icon"></a>
-          <a href="#"><img src="src/assets/icons/facebookIcon.png" alt="Facebook" class="homeFooter_icon"></a>
-          <a href="#"><img src="src/assets/icons/instagramIcon.png" alt="Instagram" class="homeFooter_icon"></a>
+          <a href="#"><img src="icons/twitterIcon.png" alt="X/Twitter" class="homeFooter_icon"></a>
+          <a href="#"><img src="icons/facebookIcon.png" alt="Facebook" class="homeFooter_icon"></a>
+          <a href="#"><img src="icons/instagramIcon.png" alt="Instagram" class="homeFooter_icon"></a>
         </div>
       </div>
 
@@ -101,7 +101,6 @@ export default function homeFooter()
 
           <h4 class="homeFooter_heading homeFooter_heading--spaced">Select Country</h4>
           <div class="homeFooter_countryWrap">
-            <img src="src/assets/icons/usFlagIcon.png" alt="US Flag" class="homeFooter_flag">
             <select class="homeFooter_country">
             <option>United States</option>
               <option>Canada</option>
